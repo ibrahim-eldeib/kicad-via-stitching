@@ -1,0 +1,42 @@
+{
+  "$schema": "https://go.kicad.org/pcm/schemas/v1",
+  "name": "Via Stitching",
+  "description": "Rule-based stitching vias: clearances, keep-outs, courtyards, plane-split aware. Settings saved with the board.",
+  "description_full": "Places stitching vias for one net only where every rule passes: separate clearances to tracks, pads and drilled holes, existing vias and the board edge; outside part courtyards, rule areas and keep-out nets or footprints; fully inside the net's pour on the layers you require; never inside another net's pour or across a power-plane split. Patterns: fill (as many as fit at a minimum spacing), staggered grid or square grid, plus an optional fence along the board edge. Settings are saved as via_stitching.json next to the board. New vias go into one group, so a rerun replaces the previous run and the whole set can be removed in one click. Includes a command-line runner for scripted use.",
+  "identifier": "com.github.ibrahim-eldeib.via-stitching",
+  "type": "plugin",
+  "author": {
+    "name": "Ibrahim-eldeib",
+    "contact": {
+      "github": "https://github.com/ibrahim-eldeib"
+    }
+  },
+  "maintainer": {
+    "name": "Ibrahim-eldeib",
+    "contact": {
+      "github": "https://github.com/ibrahim-eldeib"
+    }
+  },
+  "license": "MIT",
+  "resources": {
+    "homepage": "https://github.com/ibrahim-eldeib/kicad-via-stitching"
+  },
+  "tags": [
+    "pcb",
+    "via",
+    "stitching",
+    "ground",
+    "emc"
+  ],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "status": "stable",
+      "kicad_version": "10.0",
+      "download_url": "https://github.com/ibrahim-eldeib/kicad-via-stitching/releases/download/v1.0.0/com.github.ibrahim-eldeib.via-stitching-1.0.0.zip",
+      "download_sha256": "f7c1f7819d68e218a5d73dec836ac03ddb55e8f0dc8314a8dd588ca0d60f73cf",
+      "download_size": 27923,
+      "install_size": 67685
+    }
+  ]
+}
